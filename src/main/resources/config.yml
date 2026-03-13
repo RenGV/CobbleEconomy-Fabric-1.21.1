@@ -1,0 +1,14 @@
+Config:
+  # Message displayed by the server during a PVP battle. Leave blank ("") if you want to disable this option.
+  PVPMessage: "&e¡&b{winner} &eganó la batalla Pokémon contra &c{loser}&e!"
+
+  # Get the reward based on the average level of the pokemon team multiplied by the multiplier.
+  Battle:
+    Multiplier: 0.5
+    Player: 0.1
+
+  # Get the reward based on the level of the pokemon multiplied by the multiplier.
+  Capture:
+    Multiplier: 0.2
+    Legendary: 0.5
+    Shiny: 0.3

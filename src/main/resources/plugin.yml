@@ -1,0 +1,26 @@
+name: CobbleEconomy
+version: '1.0.0'
+main: com.rengv.cobbleeconomy.CobbleEconomy
+api-version: '1.21'
+authors: [ RenGV ]
+depend:
+  - Vault
+
+commands:
+  cobbleeconomy:
+    description: CobbleEconomy commands
+    usage: /cobbleeconomy <reload>
+    aliases: [ce, cbeconomy]
+    permission: cobbleeconomy.use
+    permission-message: §cYou don't have permission for this command.
+
+permissions:
+  cobbleeconomy.*:
+    description: Access to all permissions
+    default: true
+    children:
+      cobbleeconomy.reload: true
+
+  cobbleeconomy.reload:
+    description: Reload CobbleEconomy configuration
+    default: true
